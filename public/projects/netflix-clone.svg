@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#111"/>
+  <rect x="0" y="0" width="640" height="220" fill="url(#nf)"/>
+  <defs>
+    <linearGradient id="nf" x1="0" y1="0" x2="640" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b0a0a"/>
+      <stop offset="1" stop-color="#111"/>
+    </linearGradient>
+  </defs>
+  <text x="28" y="34" fill="#e50914" font-family="system-ui,sans-serif" font-size="18" font-weight="900" letter-spacing="1">NETFLIX</text>
+  <rect x="28" y="88" width="220" height="18" rx="4" fill="#fff"/>
+  <rect x="28" y="116" width="300" height="8" rx="4" fill="#d4d4d4"/>
+  <rect x="28" y="132" width="250" height="8" rx="4" fill="#a3a3a3"/>
+  <rect x="28" y="156" width="84" height="28" rx="4" fill="#fff"/>
+  <text x="52" y="174" fill="#000" font-family="system-ui,sans-serif" font-size="11" font-weight="700">Play</text>
+  <rect x="122" y="156" width="96" height="28" rx="4" fill="#333" stroke="#555"/>
+  <text x="142" y="174" fill="#fff" font-family="system-ui,sans-serif" font-size="11" font-weight="600">More Info</text>
+  <text x="28" y="226" fill="#fff" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Trending Now</text>
+  <rect x="28" y="238" width="110" height="66" rx="6" fill="#262626" stroke="#3f3f46"/>
+  <rect x="148" y="238" width="110" height="66" rx="6" fill="#2f1717" stroke="#522"/>
+  <rect x="268" y="238" width="110" height="66" rx="6" fill="#1e293b" stroke="#334155"/>
+  <rect x="388" y="238" width="110" height="66" rx="6" fill="#27272a" stroke="#3f3f46"/>
+  <rect x="508" y="238" width="110" height="66" rx="6" fill="#1f2937" stroke="#374151"/>
+  <text x="28" y="328" fill="#fff" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Top Rated</text>
+  <rect x="28" y="340" width="110" height="46" rx="6" fill="#1f1f1f" stroke="#333"/>
+  <rect x="148" y="340" width="110" height="46" rx="6" fill="#27272a" stroke="#333"/>
+  <rect x="268" y="340" width="110" height="46" rx="6" fill="#262626" stroke="#333"/>
+  <rect x="388" y="340" width="110" height="46" rx="6" fill="#1c1917" stroke="#333"/>
+  <rect x="508" y="340" width="110" height="46" rx="6" fill="#27272a" stroke="#333"/>
+</svg>

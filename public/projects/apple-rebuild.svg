@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#000"/>
+  <rect width="640" height="36" fill="#18181b"/>
+  <rect x="110" y="14" width="42" height="7" rx="3.5" fill="#a1a1aa"/>
+  <rect x="172" y="14" width="34" height="7" rx="3.5" fill="#71717a"/>
+  <rect x="226" y="14" width="34" height="7" rx="3.5" fill="#71717a"/>
+  <rect x="280" y="14" width="42" height="7" rx="3.5" fill="#71717a"/>
+  <rect x="342" y="14" width="42" height="7" rx="3.5" fill="#71717a"/>
+  <rect x="404" y="14" width="48" height="7" rx="3.5" fill="#71717a"/>
+  <text x="320" y="92" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="26" font-weight="700" letter-spacing="-0.5">iPhone 17 Pro</text>
+  <text x="320" y="116" text-anchor="middle" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="13">All out Pro.</text>
+  <rect x="238" y="132" width="76" height="24" rx="12" fill="#0071e3"/>
+  <text x="276" y="148" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="10" font-weight="600">Learn more</text>
+  <rect x="324" y="132" width="60" height="24" rx="12" stroke="#0071e3"/>
+  <text x="354" y="148" text-anchor="middle" fill="#2997ff" font-family="system-ui,sans-serif" font-size="10" font-weight="600">Buy</text>
+  <rect x="240" y="176" width="160" height="90" rx="16" fill="#18181b" stroke="#3f3f46"/>
+  <circle cx="282" cy="212" r="14" fill="#27272a" stroke="#52525b"/>
+  <circle cx="316" cy="212" r="14" fill="#27272a" stroke="#52525b"/>
+  <circle cx="299" cy="238" r="14" fill="#27272a" stroke="#52525b"/>
+  <rect x="18" y="286" width="294" height="96" rx="12" fill="#f5f5f7"/>
+  <text x="165" y="324" text-anchor="middle" fill="#1d1d1f" font-family="system-ui,sans-serif" font-size="15" font-weight="700">MacBook Air</text>
+  <text x="165" y="344" text-anchor="middle" fill="#6e6e73" font-family="system-ui,sans-serif" font-size="11">Lean. Mean. M4 machine.</text>
+  <rect x="328" y="286" width="294" height="96" rx="12" fill="#18181b" stroke="#27272a"/>
+  <text x="475" y="324" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="15" font-weight="700">AirPods Pro 3</text>
+  <text x="475" y="344" text-anchor="middle" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="11">Active Noise Cancellation.</text>
+</svg>

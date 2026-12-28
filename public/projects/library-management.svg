@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#0e1116"/>
+  <rect x="0" y="0" width="640" height="52" fill="#151922"/>
+  <line x1="0" y1="52" x2="640" y2="52" stroke="#252c3a"/>
+  <text x="28" y="31" fill="#fff" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Library Management System</text>
+  <rect x="460" y="15" width="152" height="24" rx="12" fill="#1f2735" stroke="#334155"/>
+  <rect x="476" y="24" width="90" height="6" rx="3" fill="#94a3b8"/>
+  <rect x="28" y="72" width="136" height="72" rx="10" fill="#151a24" stroke="#273042"/>
+  <text x="44" y="98" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11">Total Books</text>
+  <text x="44" y="126" fill="#fff" font-family="system-ui,sans-serif" font-size="22" font-weight="700">1,248</text>
+  <rect x="180" y="72" width="136" height="72" rx="10" fill="#151a24" stroke="#273042"/>
+  <text x="196" y="98" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11">Borrowed</text>
+  <text x="196" y="126" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="22" font-weight="700">86</text>
+  <rect x="332" y="72" width="136" height="72" rx="10" fill="#151a24" stroke="#273042"/>
+  <text x="348" y="98" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11">Available</text>
+  <text x="348" y="126" fill="#4ade80" font-family="system-ui,sans-serif" font-size="22" font-weight="700">1,162</text>
+  <rect x="484" y="72" width="128" height="72" rx="10" fill="#151a24" stroke="#273042"/>
+  <text x="500" y="98" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11">Members</text>
+  <text x="500" y="126" fill="#fff" font-family="system-ui,sans-serif" font-size="22" font-weight="700">340</text>
+  <rect x="28" y="164" width="584" height="208" rx="12" fill="#151a24" stroke="#273042"/>
+  <rect x="28" y="164" width="584" height="38" rx="12" fill="#1b2230"/>
+  <rect x="48" y="180" width="80" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="220" y="180" width="90" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="400" y="180" width="70" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="520" y="180" width="64" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="48" y="222" width="130" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="220" y="222" width="100" height="8" rx="4" fill="#64748b"/>
+  <rect x="400" y="218" width="58" height="16" rx="8" fill="#14532d"/>
+  <rect x="520" y="222" width="50" height="8" rx="4" fill="#38bdf8"/>
+  <line x1="48" y1="248" x2="592" y2="248" stroke="#222a38"/>
+  <rect x="48" y="268" width="145" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="220" y="268" width="85" height="8" rx="4" fill="#64748b"/>
+  <rect x="400" y="264" width="58" height="16" rx="8" fill="#1e3a8a"/>
+  <rect x="520" y="268" width="50" height="8" rx="4" fill="#38bdf8"/>
+  <line x1="48" y1="294" x2="592" y2="294" stroke="#222a38"/>
+  <rect x="48" y="314" width="115" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="220" y="314" width="110" height="8" rx="4" fill="#64748b"/>
+  <rect x="400" y="310" width="58" height="16" rx="8" fill="#14532d"/>
+  <rect x="520" y="314" width="50" height="8" rx="4" fill="#38bdf8"/>
+</svg>
