@@ -51,8 +51,8 @@ export const projects = [
     tags: ['Flutter', 'Dart', 'Provider', 'SharedPreferences'],
     image: '/projects/habesha-mart.svg',
     repo: 'https://github.com/imansuleyman571-crypto/Habshamart',
-    demo: '',
-    status: 'Development Project',
+    demo: 'https://habshamart.vercel.app/',
+    status: 'Deployed',
   },
   {
     title: 'Apple Website Rebuild',

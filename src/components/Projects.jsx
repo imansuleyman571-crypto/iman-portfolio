@@ -13,9 +13,9 @@ export default function Projects(){
       <p className="muted">{p.text}</p>
       <ul className="tags">{p.tags.map(t=><li key={t}>{t}</li>)}</ul>
       <div className="row">
-        {p.repo&&<a className="btn" href={p.repo} target="_blank" rel="noreferrer"><Github size={15}/> GitHub</a>}
-        {p.api&&<a className="btn" href={p.api} target="_blank" rel="noreferrer"><Server size={15}/> Backend API</a>}
-        {p.demo&&<a className="btn solid" href={p.demo} target="_blank" rel="noreferrer"><ExternalLink size={15}/> Live Demo</a>}
+        {p.repo&&<a className="btn" href={p.repo} target="_blank" rel="noopener noreferrer"><Github size={15}/> GitHub</a>}
+        {p.api&&<a className="btn" href={p.api} target="_blank" rel="noopener noreferrer"><Server size={15}/> Backend API</a>}
+        {p.demo&&<a className="btn solid" href={p.demo} target="_blank" rel="noopener noreferrer"><ExternalLink size={15}/> Live Demo</a>}
         {!p.repo&&!p.demo&&!p.api&&<span className="btn btn-static"><Code2 size={15}/> Local Project</span>}
       </div>
     </article></Reveal>)}</div>
